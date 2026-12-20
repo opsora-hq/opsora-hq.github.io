@@ -1,10 +1,10 @@
-# Digital Systems Portfolio
+# OPSORA | Digital Systems Portfolio
 
-A responsive, bilingual (Arabic / English) static portfolio website built for GitHub Pages.
+A responsive, bilingual (English / Arabic) static portfolio website for OPSORA, built for GitHub Pages. English is the default language; visitors can switch to Arabic.
 
 ## Included
 
-- Arabic-first layout with an Arabic / English language switch.
+- English-first layout with an English / Arabic language switch.
 - Responsive desktop, tablet, and mobile navigation.
 - Project portfolio cards with explicit development-stage labels.
 - Sections for expertise, working approach, and contact.
@@ -17,7 +17,7 @@ A responsive, bilingual (Arabic / English) static portfolio website built for Gi
    - `email`
    - `linkedin`
    - `github`
-3. Open `index.html` and replace the generic portfolio identity `DIGITAL SYSTEMS` / `أنظمة رقمية` with your chosen name or brand, if desired.
+3. Open `index.html` and the site is branded as `OPSORA`; update the brand name only if you later choose a different identity.
 4. Review all project descriptions and remove anything you do not want to publish.
 
 ## Publish with GitHub Pages

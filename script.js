@@ -8,7 +8,7 @@ const PORTFOLIO_CONFIG = {
 const languageToggle = document.getElementById('languageToggle');
 const menuToggle = document.getElementById('menuToggle');
 const nav = document.querySelector('.main-nav');
-let currentLanguage = 'ar';
+let currentLanguage = 'en';
 
 function setLanguage(language) {
   currentLanguage = language;
@@ -18,8 +18,11 @@ function setLanguage(language) {
   document.querySelectorAll('[data-ar][data-en]').forEach((element) => {
     element.innerHTML = element.dataset[language];
   });
-  languageToggle.textContent = language === 'ar' ? 'EN' : 'عربي';
+  languageToggle.textContent = language === 'ar' ? 'EN' : 'AR';
 }
+
+// Start in English; users can switch to Arabic at any time.
+setLanguage('en');
 
 languageToggle.addEventListener('click', () => {
   setLanguage(currentLanguage === 'ar' ? 'en' : 'ar');
