@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Portfolio يعرض مشاريع بناء الأنظمة الرقمية، أتمتة الأعمال، تحليل البيانات، ومنتجات SaaS.">
+  <meta property="og:title" content="Digital Systems Portfolio">
+  <meta property="og:description" content="Building practical digital systems that make work clearer, faster, and more scalable.">
+  <meta property="og:type" content="website">
+  <title>Digital Systems Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Home">
+      <span class="brand-mark">DS</span>
+      <span class="brand-name" data-ar="أنظمة رقمية" data-en="DIGITAL SYSTEMS">أنظمة رقمية</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work" data-ar="المشاريع" data-en="Work">المشاريع</a>
+      <a href="#services" data-ar="مجالات العمل" data-en="Expertise">مجالات العمل</a>
+      <a href="#about" data-ar="نبذة" data-en="About">نبذة</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="header-cta" href="#contact" data-ar="ابدأ محادثة ↗" data-en="Let's talk ↗">ابدأ محادثة ↗</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-ar="أبني أنظمة عملية للأعمال" data-en="BUILDING PRACTICAL SYSTEMS FOR BUSINESS">أبني أنظمة عملية للأعمال</span></div>
+        <h1 data-ar="من فكرة واضحة،<br><em>إلى نظام يشتغل.</em>" data-en="From a clear idea,<br><em>to a system that works.</em>">من فكرة واضحة،<br><em>إلى نظام يشتغل.</em></h1>
+        <p class="hero-lead" data-ar="أعمل على تصميم وتطوير حلول رقمية تربط العمليات والبيانات والأتمتة، وتحوّل الشغل المتكرر إلى أنظمة أوضح وأسهل في الإدارة والتوسع." data-en="I design and develop digital solutions that connect operations, data, and automation — turning repetitive work into systems that are easier to manage and scale.">أعمل على تصميم وتطوير حلول رقمية تربط العمليات والبيانات والأتمتة، وتحوّل الشغل المتكرر إلى أنظمة أوضح وأسهل في الإدارة والتوسع.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work" data-ar="استكشف المشاريع <span>↓</span>" data-en="Explore projects <span>↓</span>">استكشف المشاريع <span>↓</span></a>
+          <a class="text-link" href="#about" data-ar="اعرف طريقة شغلي ↗" data-en="How I work ↗">اعرف طريقة شغلي ↗</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span data-ar="أنظمة الأعمال" data-en="Business systems">أنظمة الأعمال</span></div>
+          <div><strong>02</strong><span data-ar="الأتمتة والذكاء الاصطناعي" data-en="Automation & AI">الأتمتة والذكاء الاصطناعي</span></div>
+          <div><strong>03</strong><span data-ar="البيانات والمنتجات الرقمية" data-en="Data & digital products">البيانات والمنتجات الرقمية</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract digital systems illustration">
+        <div class="visual-glow"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="core-card">
+          <div class="core-top"><span class="mini-label">SYSTEM / 001</span><span class="live-indicator"><i></i> LIVE THINKING</span></div>
+          <div class="core-symbol"><span></span><span></span><span></span><span></span></div>
+          <div class="core-title" data-ar="نظام مترابط" data-en="CONNECTED SYSTEM">نظام مترابط</div>
+          <div class="core-subtitle" data-ar="عمليات + بيانات + أتمتة" data-en="OPERATIONS + DATA + AUTOMATION">عمليات + بيانات + أتمتة</div>
+          <div class="flow-line"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="core-bottom"><span>DESIGN</span><span>BUILD</span><span>SCALE</span></div>
+        </div>
+        <div class="float-tag tag-a"><span class="tag-icon">⌘</span><span>WORKFLOWS</span></div>
+        <div class="float-tag tag-b"><span class="tag-icon">▦</span><span>DATA INTELLIGENCE</span></div>
+        <div class="float-tag tag-c"><span class="tag-icon">✳</span><span>PRODUCT THINKING</span></div>
+        <div class="visual-index">FIG. 01 <span>—</span> SYSTEMS IN MOTION</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="section-wrap trust-inner"><span data-ar="مجالات أركز عليها" data-en="FOCUS AREAS">مجالات أركز عليها</span><b>BUSINESS SYSTEMS</b><i></i><b>AI & AUTOMATION</b><i></i><b>DATA ANALYTICS</b><i></i><b>SAAS PRODUCTS</b></div>
+    </section>
+
+    <section class="section-wrap work-section" id="work">
+      <div class="section-heading">
+        <div><span class="section-kicker">01 / SELECTED WORK</span><h2 data-ar="مشاريع قيد البناء<br><em>وأفكار تتحول لمنتجات.</em>" data-en="Projects in progress,<br><em>ideas becoming products.</em>">مشاريع قيد البناء<br><em>وأفكار تتحول لمنتجات.</em></h2></div>
+        <p data-ar="مجموعة من الأنظمة والمبادرات التي أعمل على تطويرها. أوضّح حالة كل مشروع بدل ما أقدمه كمنتج مكتمل قبل أوانه." data-en="A selection of systems and initiatives I am developing. Each project is labeled by its real stage — no presenting work-in-progress as a finished product.">مجموعة من الأنظمة والمبادرات التي أعمل على تطويرها. أوضّح حالة كل مشروع بدل ما أقدمه كمنتج مكتمل قبل أوانه.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-art art-soliverra"><div class="art-grid"></div><div class="dashboard-window"><div class="window-bar"><i></i><i></i><i></i><span>SOLIVERRA / OPERATIONS</span></div><div class="dash-content"><div class="dash-side"></div><div class="dash-main"><div class="dash-kpis"><i></i><i></i><i></i></div><div class="dash-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="dash-rows"><i></i><i></i><i></i></div></div></div></div><span class="art-caption">ERP / HR / PAYROLL</span></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type" data-ar="نظام إدارة أعمال" data-en="BUSINESS MANAGEMENT">نظام إدارة أعمال</span><span class="status status-progress" data-ar="قيد التطوير" data-en="IN DEVELOPMENT">قيد التطوير</span></div><h3>SOLIVERRA</h3><p data-ar="منظومة لإدارة شؤون الموظفين والرواتب والعمليات، مع ربط مؤشرات لوحة التحكم بسجلات الرواتب والمدفوعات." data-en="An operations platform covering employee management and payroll, with dashboard KPIs derived from payroll and payment records.">منظومة لإدارة شؤون الموظفين والرواتب والعمليات، مع ربط مؤشرات لوحة التحكم بسجلات الرواتب والمدفوعات.</p><div class="tags"><span>HR</span><span>Payroll</span><span>ERP</span><span>Operations</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-marketing"><div class="marketing-board"><div class="board-head"><span>CONTENT → REVENUE</span><b>↗</b></div><div class="board-flow"><div>CONTENT</div><i>→</i><div>MESSAGE</div><i>→</i><div>LEAD</div></div><div class="board-bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="board-foot"><span>PIPELINE INTELLIGENCE</span><span>01—05</span></div></div></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type" data-ar="ذكاء تسويقي" data-en="MARKETING INTELLIGENCE">ذكاء تسويقي</span><span class="status status-build" data-ar="نموذج قيد البناء" data-en="BUILD IN PROGRESS">نموذج قيد البناء</span></div><h3>MARKETING-TO-REVENUE</h3><p data-ar="نظام Excel لربط أداء المحتوى بالرسائل والعملاء المحتملين والفرص والمبيعات، مع بنية بيانات موحدة." data-en="An Excel-based system connecting content performance to messages, leads, opportunities, and sales through a unified data architecture.">نظام Excel لربط أداء المحتوى بالرسائل والعملاء المحتملين والفرص والمبيعات، مع بنية بيانات موحدة.</p><div class="tags"><span>Excel</span><span>Dashboards</span><span>Sales Analytics</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-orbit"><div class="orbit-graphic"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-ring ring-c"></div><div class="orbit-center">O</div><span class="node node-a">AI</span><span class="node node-b">OPS</span><span class="node node-c">CS</span><span class="node node-d">DATA</span></div><span class="art-caption">AGENT ECOSYSTEM</span></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type" data-ar="وكلاء ذكاء اصطناعي" data-en="AI AGENTS">وكلاء ذكاء اصطناعي</span><span class="status status-plan" data-ar="تصميم وتطوير" data-en="ARCHITECTURE & BUILD">تصميم وتطوير</span></div><h3>ORBIT</h3><p data-ar="منظومة فرق ووكلاء ذكيين تبدأ بمساعد أعمال شخصي، مع مسار لتطوير مركز تواصل يعتمد على المحادثات أولًا." data-en="A reusable ecosystem of AI agent teams, starting with a personal business assistant and a chat-first contact-center direction.">منظومة فرق ووكلاء ذكيين تبدأ بمساعد أعمال شخصي، مع مسار لتطوير مركز تواصل يعتمد على المحادثات أولًا.</p><div class="tags"><span>AI Agents</span><span>n8n</span><span>Automation</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-solo"><div class="solo-page"><div class="solo-sidebar"><b>SO</b><i></i><i></i><i></i><i></i></div><div class="solo-main"><span>SOLO BUSINESS OS</span><strong>Run your<br>business clearly.</strong><div class="solo-widgets"><i></i><i></i><i></i></div><div class="solo-lines"><i></i><i></i><i></i></div></div></div><span class="art-caption">NOTION WORKSPACE</span></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type" data-ar="منتج رقمي" data-en="DIGITAL PRODUCT">منتج رقمي</span><span class="status status-build" data-ar="تطوير المنتج" data-en="PRODUCT DEVELOPMENT">تطوير المنتج</span></div><h3>SOLO BUSINESS OS</h3><p data-ar="مساحة عمل على Notion لإدارة العملاء والخدمات والمشروعات والفواتير والمدفوعات والمصروفات، مع اعتبار المدفوعات مصدر الإيراد الأساسي." data-en="A Notion workspace for managing clients, services, projects, invoices, payments, and expenses — with payments as the source of truth for revenue.">مساحة عمل على Notion لإدارة العملاء والخدمات والمشروعات والفواتير والمدفوعات والمصروفات، مع اعتبار المدفوعات مصدر الإيراد الأساسي.</p><div class="tags"><span>Notion</span><span>Business OS</span><span>Product Design</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-loadmaster"><div class="trailer-scene"><div class="load-box box-one"></div><div class="load-box box-two"></div><div class="load-box box-three"></div><div class="trailer-line"></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div><div class="measure measure-h">MAX HEIGHT</div><div class="measure measure-w">LOAD PLAN</div></div><span class="art-caption">CARGO OPTIMIZATION</span></div>
+          <div class="project-info"><div class="project-topline"><span class="project-type" data-ar="تخطيط الشحن" data-en="SHIPPING PLANNING">تخطيط الشحن</span><span class="status status-concept" data-ar="نموذج أولي" data-en="EARLY PROTOTYPE">نموذج أولي</span></div><h3>LOADMASTER PRO</h3><p data-ar="فكرة أداة Excel لتخطيط تحميل المنتجات داخل المقطورات، مع مراعاة الأبعاد والارتفاعات والقيود التشغيلية." data-en="An Excel tool concept for planning product loads inside trailers while accounting for dimensions, height limits, and operating constraints.">فكرة أداة Excel لتخطيط تحميل المنتجات داخل المقطورات، مع مراعاة الأبعاد والارتفاعات والقيود التشغيلية.</p><div class="tags"><span>Excel</span><span>Optimization</span><span>Logistics</span></div></div>
+        </article>
+      </div>
+      <p class="confidential-note"><span>✳</span><span data-ar="بعض التفاصيل الفنية وملفات التنفيذ غير منشورة حفاظًا على خصوصية المشاريع والبيانات." data-en="Some implementation details and source files are kept private to protect project and business information.">بعض التفاصيل الفنية وملفات التنفيذ غير منشورة حفاظًا على خصوصية المشاريع والبيانات.</span></p>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><div><span class="section-kicker">02 / WHAT I BUILD</span><h2 data-ar="أحوّل التعقيد<br><em>إلى خطوات مفهومة.</em>" data-en="Turning complexity<br><em>into clear next steps.</em>">أحوّل التعقيد<br><em>إلى خطوات مفهومة.</em></h2></div><p data-ar="أركز على حلول تخدم طريقة الشغل الفعلية، مش مجرد واجهات شكلها حلو." data-en="I focus on solutions that fit real workflows — not just interfaces that look good.">أركز على حلول تخدم طريقة الشغل الفعلية، مش مجرد واجهات شكلها حلو.</p></div>
+        <div class="service-list">
+          <div class="service-row"><span class="service-num">01</span><div><h3 data-ar="أنظمة الأعمال و ERP" data-en="Business Systems & ERP">أنظمة الأعمال و ERP</h3><p data-ar="تصميم تدفقات العمل وإدارة الموظفين والرواتب والعمليات." data-en="Workflow design, employee operations, payroll, and operational systems.">تصميم تدفقات العمل وإدارة الموظفين والرواتب والعمليات.</p></div><span class="service-arrow">↗</span></div>
+          <div class="service-row"><span class="service-num">02</span><div><h3 data-ar="الأتمتة والذكاء الاصطناعي" data-en="Automation & AI">الأتمتة والذكاء الاصطناعي</h3><p data-ar="ربط الأدوات وواجهات API وبناء تدفقات ووكلاء يقللون العمل اليدوي." data-en="Connecting tools and APIs, and building workflows and agents that reduce manual work.">ربط الأدوات وواجهات API وبناء تدفقات ووكلاء يقللون العمل اليدوي.</p></div><span class="service-arrow">↗</span></div>
+          <div class="service-row"><span class="service-num">03</span><div><h3 data-ar="تحليل البيانات ولوحات التحكم" data-en="Data Analytics & Dashboards">تحليل البيانات ولوحات التحكم</h3><p data-ar="تنظيم البيانات وتحويلها إلى مؤشرات وتقارير تساعد على اتخاذ القرار." data-en="Structuring data and turning it into metrics and reports for better decisions.">تنظيم البيانات وتحويلها إلى مؤشرات وتقارير تساعد على اتخاذ القرار.</p></div><span class="service-arrow">↗</span></div>
+          <div class="service-row"><span class="service-num">04</span><div><h3 data-ar="تصميم المنتجات الرقمية" data-en="Digital Product Design">تصميم المنتجات الرقمية</h3><p data-ar="تحويل احتياج واضح إلى منتج قابل للاستخدام والتطوير والتوسع." data-en="Turning a clear need into a product that can be used, improved, and scaled.">تحويل احتياج واضح إلى منتج قابل للاستخدام والتطوير والتوسع.</p></div><span class="service-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="about-mark"><span>THINK</span><b>→</b><span>DESIGN</span><b>→</b><span>BUILD</span></div>
+      <div class="about-content"><span class="section-kicker">03 / APPROACH</span><h2 data-ar="الهدف مش إضافة أداة جديدة.<br><em>الهدف إن الشغل يمشي بشكل أفضل.</em>" data-en="The goal isn't adding another tool.<br><em>It's making the work run better.</em>">الهدف مش إضافة أداة جديدة.<br><em>الهدف إن الشغل يمشي بشكل أفضل.</em></h2><p data-ar="أبدأ بفهم المشكلة ومسار العمل، ثم أنظم البيانات، وأصمم الحل، وأختبره على سيناريوهات واقعية. أفضّل الأنظمة الواضحة والقابلة للصيانة على الحلول المعقدة التي يصعب استخدامها." data-en="I start by understanding the problem and workflow, then structure the data, design the solution, and test it against realistic scenarios. I value clear, maintainable systems over complexity that is hard to use.">أبدأ بفهم المشكلة ومسار العمل، ثم أنظم البيانات، وأصمم الحل، وأختبره على سيناريوهات واقعية. أفضّل الأنظمة الواضحة والقابلة للصيانة على الحلول المعقدة التي يصعب استخدامها.</p><div class="principles"><span><b>01</b><small data-ar="فهم المشكلة أولًا" data-en="Understand first">فهم المشكلة أولًا</small></span><span><b>02</b><small data-ar="بناء قابل للتطوير" data-en="Build to scale">بناء قابل للتطوير</small></span><span><b>03</b><small data-ar="نتائج قابلة للقياس" data-en="Measure outcomes">نتائج قابلة للقياس</small></span></div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><span class="section-kicker">04 / GET IN TOUCH</span><h2 data-ar="عندك مشكلة تستحق<br><em>حلًا أفضل؟</em>" data-en="Have a problem that<br><em>deserves a better solution?</em>">عندك مشكلة تستحق<br><em>حلًا أفضل؟</em></h2><p data-ar="متاح لمناقشة مشاريع الأنظمة الرقمية والأتمتة وتحليل البيانات وتطوير المنتجات." data-en="Open to discussing digital systems, automation, data analytics, and product development projects.">متاح لمناقشة مشاريع الأنظمة الرقمية والأتمتة وتحليل البيانات وتطوير المنتجات.</p><div class="contact-actions"><a href="#" class="button button-primary" id="emailLink" data-ar="راسلني عبر البريد ↗" data-en="Send an email ↗">راسلني عبر البريد ↗</a><a href="#" class="button button-outline" id="linkedinLink" target="_blank" rel="noopener" data-ar="LinkedIn ↗" data-en="LinkedIn ↗">LinkedIn ↗</a></div><span class="contact-foot" data-ar="بيانات التواصل تُضاف من ملف script.js قبل النشر." data-en="Contact details are configured in script.js before publishing.">بيانات التواصل تُضاف من ملف script.js قبل النشر.</span></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">DS</span><span class="brand-name">DIGITAL SYSTEMS</span></a><span data-ar="مبني على التفكير الواضح والتنفيذ العملي." data-en="Built on clear thinking and practical execution.">مبني على التفكير الواضح والتنفيذ العملي.</span><span>© <span id="year"></span> <span data-ar="جميع الحقوق محفوظة" data-en="All rights reserved">جميع الحقوق محفوظة</span></span></div></footer>
+</body>
+</html>
